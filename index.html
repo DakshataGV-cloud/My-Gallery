@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Gallery</title>
+
+<style>
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+    text-align:center;
+}
+
+h1{
+    color:#333;
+    margin-top:30px;
+}
+
+.gallery{
+    width:80%;
+    margin:auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.gallery img{
+    width:250px;
+    height:180px;
+    border-radius:10px;
+    border:3px solid white;
+    box-shadow:0 0 10px gray;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.card{
+    background:white;
+    padding:10px;
+    border-radius:10px;
+}
+
+.card p{
+    font-size:18px;
+    color:#555;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>My Photo Gallery</h1>
+
+<p>Beautiful Moments Collection</p>
+
+<div class="gallery">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg-7I0bxbn9AoYERRHNnCXQAtKQaChstN4YRv0ixJEMw&s=10">
+<p>Birds</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXCsW10nAjoXFTDiXZW7Y-fPj9YPUX0aDKyIj-R9lhYw&s=10">
+<p>Nature</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgPePv1XQe6q7BY8sgTxN27-do-V6kNAW_KVSAU1imyw&s=10">
+<p>Animals</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP-GC3v-BzsbqaOcFQV7dUxbeXXjKsWhBBD8-5h3kZmg&s=10">
+<p>City</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB5NeTrTz1EvooCC6iFZMkaiLV8Dk3AYtTLnaGsKcuVA&s=10">
+<p>Art</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK3cK-ridtDwFeJ7ysFhCLVBB1mzuqx4Jszuv9bxsnWg&s=10">
+<p>Photography</p>
+</div>
+
+</div>
+
+</body>
+</html>
